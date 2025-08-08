@@ -16,7 +16,7 @@ A clean and responsive Quiz Application built with React that allows users to an
 
 ##  Live Demo
 
-((https://react-quiz-sigma-seven.vercel.app/))
+[((https://react-quiz-sigma-seven.vercel.app/))](https://react-quiz-sigma-seven.vercel.app/)
 
 ---
 
