@@ -1,0 +1,40 @@
+.questions {
+    padding-top: 50px;
+    h3 {
+        padding-bottom: 30px;
+    }
+}
+.questions ul {
+    max-width: 400px;
+    margin: auto;
+    display: flex;
+    flex-direction: column ;
+}
+.questions ul button {
+    width: 100%;
+    margin: 10px 0;
+}
+.select {
+    background: #36BCF7 !important;
+    border: none !important;
+    transform: translateX(20px);
+}
+.correct {
+    color: #fff;
+    background: green !important;
+    border: solid 2px #fff;
+    &:hover {
+        background: green;
+    }
+}
+.wrong {
+    color: #fff;
+    background: red;
+    border: solid 2px #f00;
+    &:hover {
+        background: #f00;
+    }
+}
+.cursor {
+    cursor: not-allowed;
+}

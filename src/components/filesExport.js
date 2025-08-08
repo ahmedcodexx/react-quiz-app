@@ -1,0 +1,6 @@
+export {default as Header} from './header/Header'
+export {default as Main} from './main/Main'
+export {default as StartScreen} from './start/StartScreen'
+export {default as Error} from './error/Error'
+export {default as Questions} from './questions/Questions'
+export {default as FinishQuiz} from './finishQuiz/FinishQuiz'

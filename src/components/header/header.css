@@ -1,0 +1,9 @@
+div img {
+    animation: react-spin 13s linear infinite;
+}
+
+@keyframes react-spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
