@@ -1,8 +1,11 @@
+import { useQuiz } from "../context/useQuiz"
 import CustomBtn from "../customBtn/CustomBtn"
 
-const QuizBtn = ({dispatch, index, numQuestions}) => {
-    if (index < numQuestions - 1) return (<CustomBtn dispatch={dispatch} dispatchType={"nextQuiz"} btnName={"Next"}/>)
-    if (index === numQuestions - 1) return (<CustomBtn dispatch={dispatch} dispatchType={"finishQuiz"} btnName={"Finish"}/>)
+const QuizBtn = () => {
+    const {state, numQuestions} = useQuiz();
+
+    if (state.index < numQuestions - 1) return (<CustomBtn dispatchType={"nextQuiz"} btnName={"Next"}/>)
+    if (state.index === numQuestions - 1) return (<CustomBtn dispatchType={"finishQuiz"} btnName={"Finish"}/>)
 }
 
 export default QuizBtn

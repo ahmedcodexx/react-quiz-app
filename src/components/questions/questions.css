@@ -38,3 +38,11 @@
 .cursor {
     cursor: not-allowed;
 }
+.quiz-footer {
+    max-width: 400px;
+    height: 50px;
+    margin: 10px auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}

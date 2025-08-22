@@ -1,6 +1,9 @@
+import { useQuiz } from "../context/useQuiz"
 import "./startScreen.css"
 
-const StartScreen = ({numQuestions, dispatch}) => {
+const StartScreen = () => {
+  const {numQuestions, dispatch} = useQuiz()
+
   return (
     <div className="start-screen">
         <h1>Welcome To React QuiZ</h1>

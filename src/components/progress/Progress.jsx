@@ -1,5 +1,9 @@
+import { useQuiz } from "../context/useQuiz"
 
-const Progress = ({ index, numQuestions, points, maxPoints, answer }) => {
+const Progress = () => {
+    const {state, numQuestions, maxPoints} = useQuiz();
+    const {index, points, answer} = state;
+    
     return (
         <div style={{ paddingTop: '50px', maxWidth: "400px", margin: 'auto' }} >
             <progress style={{width: '100%'}} className='prog' max={numQuestions} value={index + Number(answer !== null)} />
